@@ -1,4 +1,4 @@
-## MatchCV — IA para Compatibilidade entre Currículo e Vaga
+## SenseCV — IA para Compatibilidade entre Currículo e Vaga
 
 Sistema de IA que analisa um currículo e uma descrição de vaga de tecnologia, extrai informações estruturadas de ambos os documentos, realiza o *matching* entre requisitos e competências e gera um **score de aderência** acompanhado de um **feedback explicável**.
 
